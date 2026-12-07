@@ -9,7 +9,6 @@ Pretrained large-scale protein language models, such as ESM-1b and ProtTrans, ar
 ### 1. Requirement
 > * Python >=3.8  
 > * Pytorch >=1.10
-> * adapter-transformers >=3.1.0
 
 The codes are tested under Ubuntu.
 
