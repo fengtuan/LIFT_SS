@@ -3,7 +3,6 @@ import torch.nn.functional as F
 import torch.nn as nn
 import numpy as np
 
-
 class LDAM_SoftmaxLoss(torch.nn.Module):
     def __init__(self, num_classes, embed_dim, tau,cls_num_list, max_m=1.0):
         super(LDAM_SoftmaxLoss, self).__init__()        
